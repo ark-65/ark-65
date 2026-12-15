@@ -58,20 +58,20 @@ const ark65 = {
 
 <!-- DAILY-UPDATE:START -->
 <p align="center">
-<strong>🔮 Daily Horoscope Tips • 2026-12-14 (Asia/Shanghai)</strong><br/>
-♈ 白羊座 Aries: 用问题引导思考<br/>
-♉ 金牛座 Taurus: 选择最小可行步骤<br/>
-♊ 双子座 Gemini: 用灵活替代僵化<br/>
-♋ 巨蟹座 Cancer: 善待身体，早睡早起<br/>
-♌ 狮子座 Leo: 保持谦逊与锋芒<br/>
-♍ 处女座 Virgo: 保持节奏，不急不徐<br/>
-♎ 天秤座 Libra: 克制情绪，保持耐心<br/>
-♏ 天蝎座 Scorpio: 避免冲动消费，理性一点<br/>
-♐ 射手座 Sagittarius: 今天适合开始新计划<br/>
-♑ 摩羯座 Capricorn: 学一点微小的新技能<br/>
-♒ 水瓶座 Aquarius: 听一首让你振奋的歌<br/>
-♓ 双鱼座 Pisces: 保持学习节奏，稳步积累<br/>
-<br/>✨ 今日幸运星座：♈ 白羊座 Aries
+<strong>🔮 Daily Horoscope Tips • 2026-12-16 (Asia/Shanghai)</strong><br/>
+♈ 白羊座 Aries: 表达清楚边界与预期<br/>
+♉ 金牛座 Taurus: 保持专业与善意<br/>
+♊ 双子座 Gemini: 保持信息整洁，减少噪音<br/>
+♋ 巨蟹座 Cancer: 让环境为你服务<br/>
+♌ 狮子座 Leo: 一次只做一件事<br/>
+♍ 处女座 Virgo: 试着早睡早起，效率更高<br/>
+♎ 天秤座 Libra: 今日适合学习和吸收新知<br/>
+♏ 天蝎座 Scorpio: 做个小小的善举，运势+1<br/>
+♐ 射手座 Sagittarius: 把待办清单精简到三件<br/>
+♑ 摩羯座 Capricorn: 给未来的自己写一封信<br/>
+♒ 水瓶座 Aquarius: 给同事或朋友一句感谢<br/>
+♓ 双鱼座 Pisces: 注意用眼健康<br/>
+<br/>✨ 今日幸运星座：♊ 双子座 Gemini
 </p>
 <!-- DAILY-UPDATE:END -->
 

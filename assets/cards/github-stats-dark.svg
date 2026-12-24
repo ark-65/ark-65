@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">ark-65&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 17, Total Commits  : 3597, Total PRs: 2739, Total Issues: 156, Contributed to (last year): 15</desc>
+        <desc id="descId">Total Stars Earned: 17, Total Commits  : 3599, Total PRs: 2739, Total Issues: 156, Contributed to (last year): 15</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 67.93352408667833;
+        stroke-dashoffset: 67.95597270334;
       }
     }
 
